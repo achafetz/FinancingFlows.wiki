@@ -1,1 +1,6 @@
-Welcome to the FinancingFlows wiki!
+Directory
+  
+- [Countries in Dataset] (https://github.com/achafetz/FinancingFlows/wiki/Countries-in-Dataset)
+- [Data sources] (https://github.com/achafetz/FinancingFlows/wiki/Data-Sources)
+- [Top Flows] (https://github.com/achafetz/FinancingFlows/wiki/Top-Flows)
+- [Variable Definitions] (https://github.com/achafetz/FinancingFlows/wiki/Variable-Defitions)
