@@ -1,0 +1,49 @@
+####Codebook for Stata data file  
+  
+| variable                     | Obs   | Unique | Mean      | Min        | Max      | Label                                                                             | Source                               |
+|------------------------------|-------|--------|-----------|------------|----------|-----------------------------------------------------------------------------------|--------------------------------------|
+| ctry                         | 10700 | 200    | 100.3813  | 1          | 200      | Country                                                                           |                                      |
+| iso                          | 10700 | 200    | .         | .          | .        | ISO country code                                                                  |                                      |
+| year                         | 10700 | 54     | 1986.659  | 1960       | 2013     | Year                                                                              |                                      |
+| reg_wb                       | 9072  | 7      | 3.904762  | 1          | 7        | Region, World Bank                                                                | WDI                                  |
+| reg_usaid                    | 5508  | 6      | 2.5       | 1          | 6        | Region, USAID                                                                     | USAID                                |
+| inclvl_wb                    | 9072  | 5      | 3.714286  | 1          | 5        | Income Group (2015), World Bank                                                   | WDI                                  |
+| landlockeddev                | 9782  | 2      | 1.176651  | 1          | 2        | Landlocked Developing Countries                                                   | UNCTAD                               |
+| ldc                          | 9782  | 2      | 1.264976  | 1          | 2        | Least Developed Countries (2015), UNCTAD                                          | UNCTAD                               |
+| devstatus                    | 10700 | 3      | 2.273832  | 2          | 4        | Development Status (2015), UNCTAD                                                 | UNCTAD                               |
+| cpi_d                        | 10700 | 54     | 0.5323502 | 0.1357217  | 1.068339 | US CPI Deflator (2010 base)                                                       | WDI                                  |
+| oda                          | 8552  | 6920   | 298.332   | -943.15    | 30213.11 | ODA, millions current USD                                                         | OECD                                 |
+| oof                          | 6596  | 4468   | 75.06108  | -8379.9    | 6818.92  | OOF, millions current USD                                                         | OECD                                 |
+| private                      | 7092  | 5758   | 539.9634  | -56749.82  | 82266.08 | Private, millions current USD                                                     | OECD                                 |
+| remittances                  | 3936  | 3661   | 1008.521  | 0          | 69970.36 | Remittances, millions current USD                                                 | WDI                                  |
+| gdp                          | 6780  | 6778   | 45312.59  | 8.824746   | 9240270  | GDP, millions current USD                                                         | WDI                                  |
+| gdp_ppp                      | 3532  | 3532   | 173487.8  | 13.80169   | 1.62E+07 | GDP PPP, millions current international $                                         | WDI                                  |
+| population                   | 8971  | 8947   | 23.80399  | 0.005563   | 1357.38  | Population, millions                                                              | WDI                                  |
+| gni_pc                       | 5899  | 1155   | 3128.844  | 40         | 120490   | GNI per capita, Atlas method (current US$)                                        | Wdi                                  |
+| yrlyinclvl                   | 3629  | 4      | 2.092587  | 1          | 4        | WB Annual Country Classification                                                  | WDI (author's calculations)          |
+| taxrev                       | 1621  | 1621   | 13910.65  | 0.1424898  | 778775.4 | Tax Revenue (central government), millions current USD                            | WDI                                  |
+| rev_tax                      | 567   | 567    | 6.85E+08  | 12.38214   | 5.91E+10 | Tax revenue (general govt), millions USD                                          | IMF GFS                              |
+| rev_nontax                   | 544   | 544    | 6.39E+08  | 26.48732   | 6.41E+10 | Non-tax revenue (general govt), millions USD                                      | IMF GFS                              |
+| genrev                       | 3081  | 3050   | 22851.7   | 0          | 2669190  | Overall revenue (general govt), millions USD                                      | IMF WEO                              |
+| cpia14                       | 3888  | 60     | 3.273056  | 1.99       | 4.44     | CPIA 2014 (2013)                                                                  | WB via Mike Crosswell                |
+| tot_resource_rev             | 940   | 929    | 13.54209  | -0.7210133 | 79.11037 | Total Resource Revenue (% of GDP)                                                 | ICTD                                 |
+| tot_nresource_rev_inc_sc     | 913   | 913    | 13.96822  | 1.252897   | 50.81683 | Total Non-Resource Revenue including social contribitions (% of GDP).             | ICTD                                 |
+| resource_taxes               | 3695  | 566    | 0.8970059 | -0.7210133 | 44.83669 | Resource taxes( % of GDP)                                                         | ICTD                                 |
+| nresource_tax_inc_sc         | 3391  | 3385   | 15.41343  | 0.0858074  | 57.71168 | Non-Resource tax including social contributions (% of GDP)                        | ICTD                                 |
+| nresource_tax_ex_sc          | 3698  | 3688   | 14.24126  | 0.0858074  | 57.71168 | Non-resource tax excluding social contributions (% of GDP)                        | ICTD                                 |
+| nresource_nontax             | 676   | 666    | 4.015724  | 0          | 76.53271 | Non-Resource Component of Non-Tax (% of GDP)                                      | ICTD                                 |
+| resource_nontax              | 678   | 667    | 12.20405  | 0          | 76.68784 | Resources Component of Non-Tax (% of GDP)                                         | ICTD                                 |
+| social_contrib               | 2579  | 1265   | 1.617521  | 0          | 16.76871 | Social contributions (% of GDP)                                                   | ICTD                                 |
+| grants                       | 3072  | 2524   | 3.80367   | 0          | 150.5442 | Grants (% of GDP)                                                                 | ICTD                                 |
+| fragile                      | 3888  | 2      | 1.25      | 1          | 2        | Fragile Country (2014)                                                            | Mike Crosswell, author's calcuations |
+| trv_tot_resource_rev         | 924   | 914    | 7711.578  | -28.00798  | 286407.9 | Total Resource Revenue , millions current USD                                     | ICTD + WDI, author's calcuations     |
+| trv_tot_nresource_rev_inc_sc | 897   | 897    | 6054.674  | 11.66194   | 113418   | Total Non-Resource Revenue including social contribitions , millions current USD. | ICTD + WDI, author's calcuations     |
+| trv_resource_taxes           | 3614  | 567    | 399.7213  | -28.00798  | 82119.29 | Resource taxes( % of GDP)                                                         | ICTD + WDI, author's calcuations     |
+| trv_nresource_tax_inc_sc     | 3313  | 3313   | 9063.198  | 1.47231    | 1081193  | Non-Resource tax including social contributions , millions current USD            | ICTD + WDI, author's calcuations     |
+| trv_nresource_tax_ex_sc      | 3622  | 3622   | 7576.764  | 1.47231    | 1081193  | Non-resource tax excluding social contributions , millions current USD            | ICTD + WDI, author's calcuations     |
+| trv_nresource_nontax         | 668   | 658    | 1690.427  | 0          | 34973.08 | Non-Resource Component of Non-Tax , millions current USD                          | ICTD + WDI, author's calcuations     |
+| trv_resource_nontax          | 670   | 660    | 8506.137  | 0          | 286407.9 | Resources Component of Non-Tax , millions current USD                             | ICTD + WDI, author's calcuations     |
+| trv_social_contrib           | 2527  | 1253   | 1247.34   | 0          | 138350.9 | Social contributions , millions current USD                                       | ICTD + WDI, author's calcuations     |
+| trv_grants                   | 3018  | 2479   | 109.2416  | 0          | 13924.95 | Grants , millions current USD                                                     | ICTD + WDI, author's calcuations     |
+| epol_taxrev                  | 4315  | 4315   | 56498.35  | 0.0070144  | 9651189  | Extrapolated Tax Revenue (central govt)                                           | WDI (author's calcuations)           |
+| resdep                       | 2862  | 2      | 1.396226  | 1          | 2        | Resource Dependent (in past 5 years)                                              | ICTD (author's calcuations)          |
