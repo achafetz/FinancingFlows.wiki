@@ -1,14 +1,14 @@
-####Official Development Assistance (ODA), Net Disbursement
+#### Official Development Assistance (ODA), Net Disbursement
 *[Source: OECD QWIDS,](http://stats.oecd.org/qwids/) DAC2A*	
 
 Grants or loans to countries and territories on the DAC List of ODA Recipients (developing countries) and to multilateral agencies which are: (a) undertaken by the official sector; (b) with promotion of economic development and welfare as the main objective; (c) at concessional financial terms (if a loan, having a grant element of at least 25 per cent). In addition to financial flows, technical co-operation is included in aid. Grants, loans and credits for military purposes are excluded. Transfer payments to private individuals (e.g. pensions, reparations or insurance payouts) are in general not counted. 
 
-####Other Official Flows (OOF), Net (Assumed) Disbursement
+#### Other Official Flows (OOF), Net (Assumed) Disbursement
 *[Source: OECD QWIDS,](http://stats.oecd.org/qwids/) DAC2b*
 
 Transactions by the official sector with countries on the DAC List of ODA Recipients which do not meet the conditions for eligibility as Official Development Assistance, either because they are not primarily aimed at development, or because they have a grant element of less than 25 per cent. 
 
-####Private Flows, Net Disbursement
+#### Private Flows, Net Disbursement
 *[Source: OECD QWIDS,](http://stats.oecd.org/qwids/) DAC4*
 
 Consist of flows at market terms financed out of private sector resources (i.e. changes in holdings of private long-term assets held by residents of the reporting country) and private grants (i.e. grants by non-governmental organizations and other private bodies, net of subsidies received from the official sector).
@@ -19,12 +19,12 @@ In data presentations which focus on the outflow of funds from donors, private f
 - Securities of multilateral agencies: This covers the transactions of the private non-bank and bank sector in bonds, debentures, etc., issued by multilateral institutions.
 - Bilateral portfolio investment and other: Includes bank lending and the purchase of shares, bonds and real estate.
 
-####Personal remittances, received
+#### Personal remittances, received
 *[Source: World Bank WDI](http://data.worldbank.org/)*
 
 Personal transfers consist of all current transfers in cash or in kind made or received by resident households to or from nonresident households. Personal transfers thus include all current transfers between resident and nonresident individuals. Compensation of employees refers to the income of border, seasonal, and other short-term workers who are employed in an economy where they are not resident and of residents employed by nonresident entities. Data are the sum of two items defined in the sixth edition of the IMF's Balance of Payments Manual: personal transfers and compensation of employees. Data are in current U.S. dollars. World Bank staff estimates based on IMF balance of payments data.
 
-####Tax Revenue (Central Government)
+#### Tax Revenue (Central Government)
 *[Source: IMF WEO](www.imf.org/external/pubs/ft/weo/2015/01/weodata/download.aspx)*  
 Converted from National Currency to current USD using WDI period average exchange rates (US CPI: 2000 = 100)
 
