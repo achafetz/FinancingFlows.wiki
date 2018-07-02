@@ -4,7 +4,7 @@
 - Private Revenue
 
 [World Bank - WDI](http://data.worldbank.org/)
-- [Income level classification] (https://datahelpdesk.worldbank.org/knowledgebase/articles/378833-how-are-the-income-group-thresholds-determined)
+- [Income level classification](https://datahelpdesk.worldbank.org/knowledgebase/articles/378833-how-are-the-income-group-thresholds-determined)
 - GDP 
 - GDP, PPP 
 - Population 
