@@ -1,7 +1,7 @@
-##Average Financial Flows (2010-2012)  	
+## Average Financial Flows (2010-2012)  	
  _in billions of current USD_ 	
 
-###Least Developed Countries
+### Least Developed Countries
 | Rank | Country          | Avg Flows |
 |------|------------------|-----------|
 | 1    | Bangladesh       | 15        |
@@ -29,7 +29,7 @@
 | 9    | *Asia, regional*                  | *21.8*      |
 | 10   | Egypt, Arab Rep.                 | 20.8      |
 
-###Other Developed Countries (only)  
+### Other Developed Countries (only)  
 | Rank | Country          | Avg Flows |
 |------|------------------|-----------|
 | 1    | India            | 84.7      |
