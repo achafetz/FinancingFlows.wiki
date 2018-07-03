@@ -46,7 +46,7 @@ Total population is based on the de facto definition of population, which counts
 
 #### Least Developed Countries
 *[Source: UNCTAD](http://unctadstat.unctad.org/wds/ReportFolders/reportFolders.aspx)*  
-LDCs are low-income countries confronting severe structural impediments to sustainable development. There are currently 48 countries designated by the United Nations as least developed countries (LDCs). [Read more here.] (http://www.un.org/en/development/desa/policy/cdp/ldc_info.shtml)
+LDCs are low-income countries confronting severe structural impediments to sustainable development. There are currently 48 countries designated by the United Nations as least developed countries (LDCs). [Read more here.](http://www.un.org/en/development/desa/policy/cdp/ldc_info.shtml)
 
 #### Region
 *[Source: World Bank WDI](http://data.worldbank.org/)*  
